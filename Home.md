@@ -1,1 +1,1 @@
-Welcome to the spun wiki!
+![spun logo](http://spunjs.com/images/logo.png =250x250)
