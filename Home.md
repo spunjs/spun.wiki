@@ -1,1 +1,1 @@
-![spun logo](http://spunjs.com/images/logo.png =250x250)
+<img alt="spun logo" src="http://spunjs.com/images/logo.png" height="250" width="250"/>
